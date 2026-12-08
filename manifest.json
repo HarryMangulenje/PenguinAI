@@ -1,0 +1,162 @@
+{
+  "id": "penguin-ai",
+  "name": "Penguin AI",
+  "short_name": "Penguin AI",
+  "description": "Chat with Gemini, run Python in your browser, create images, scan with the camera, edit and convert documents.",
+  "lang": "en-ZA",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "categories": [
+    "productivity",
+    "utilities",
+    "education"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshot-narrow-1.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Chat with sources and cautions"
+    },
+    {
+      "src": "screenshot-narrow-2.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Create images with several engines"
+    },
+    {
+      "src": "screenshot-narrow-3.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Scan documents with the camera"
+    },
+    {
+      "src": "screenshot-narrow-4.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Build editable Word documents"
+    },
+    {
+      "src": "screenshot-narrow-5.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Python engine in your browser"
+    },
+    {
+      "src": "screenshot-wide-1.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Chat on a larger screen"
+    },
+    {
+      "src": "screenshot-wide-2.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Document builder with live preview"
+    },
+    {
+      "src": "screenshot-wide-3.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Python engine and file tools"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Scan with camera",
+      "short_name": "Scan",
+      "description": "Capture a document or object",
+      "url": "./index.html#scan",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Python engine",
+      "short_name": "Python",
+      "description": "Run Python tasks in your browser",
+      "url": "./index.html#py",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Create an image",
+      "short_name": "Create",
+      "description": "Generate a picture from words",
+      "url": "./index.html#create",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Build a document",
+      "short_name": "Docs",
+      "description": "Make an editable Word document",
+      "url": "./index.html#docs",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
